@@ -1,0 +1,2 @@
+# typzi-wallpaper
+update wallpeper
